@@ -41,8 +41,8 @@ smart-center/
 ├── Backend/                 # NestJS API, Prisma schema, Business Logic
 │   ├── prisma/             # Database schema & migrations
 │   └── src/                # Modules (auth, class, student, invoice, payment,...)
-├── Frontend/                # Web Admin & Teacher Portal (React 19 + Vite + AntD)
-├── Mobile/                  # Parent Mobile App (React Native + Expo Router)
+├── Frontend/                # Web Admin & Teacher Portal (React 19 + Vite)
+├── Mobile/                  # Parent Mobile App (React Native + Expo)
 └── docker-compose.yaml      # File chạy nhanh DB, Backend và Frontend
 ```
 
