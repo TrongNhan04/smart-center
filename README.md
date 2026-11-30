@@ -1,4 +1,4 @@
-# 🎓 Smart Center - Hệ Thống Hỗ Trợ Quản Lý Trung Tâm Đào Tạo
+# 🎓 Hệ Thống Hỗ Trợ Quản Lý Trung Tâm Đào Tạo
 
 > Hệ thống hỗ trợ quản trị trung tâm giáo dục hai nền tảng gồm **Web Portal** (dành cho Admin & Giáo viên) và **Mobile App** (dành cho Phụ huynh).
 
