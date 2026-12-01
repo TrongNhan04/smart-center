@@ -6,9 +6,9 @@
 
 ## 📌 Tổng quan dự án
 
-**Smart Center** là giải pháp số hóa toàn diện quy trình vận hành trung tâm đào tạo:
-* **Admin / Quản lý:** Quản lý học vụ, nhân sự và tài chính - công nợ.
-* **Giáo viên:** Nhận lớp, cập nhật nội dung bài học, ghi nhận xét buổi học và tài liệu đính kèm.
+**Smart Center** là giải pháp số hóa hỗ trợ quy trình vận hành trung tâm đào tạo:
+* **Admin / Quản lý:** Quản lý học vụ, nhân sự và tài chính.
+* **Giáo viên:** Nhận lớp, vận hành và cập nhật kết quả buổi học.
 * **Phụ huynh (Mobile App):** Theo dõi tiến độ học tập của con, nhận thông báo kết quả học tập và thanh toán học phí trực tuyến.
 ---
 
@@ -24,14 +24,14 @@
 
 ### **Frontend (Web Portal - Admin & Giáo viên)**
 * **Core:** React 19, TypeScript, Vite
-* **UI Library:** Ant Design (v6), React Icons
+* **UI Library:** Ant Design (v6)
 * **State Management:** Zustand
 * **Routing & Networking:** React Router v7, Axios (Interceptors)
 
 ### **Mobile App (Ứng dụng Phụ huynh)**
 * **Platform:** React Native (0.81), Expo (SDK 54)
 * **Navigation:** Expo Router (File-based Routing)
-* **UI:** React Native Paper, React Native Reanimated
+* **UI:** React Native Paper
 ---
 
 ## 📂 Cấu trúc dự án (Monorepo Layout)
@@ -46,7 +46,11 @@ smart-center/
 └── docker-compose.yaml      # File chạy nhanh DB, Backend và Frontend
 ```
 
----
+## 🗄️ Cơ sở dữ liệu
+<p align="center"> 
+    <img width="900" alt="classppt" 
+      src="https://github.com/user-attachments/assets/be5d7808-4d28-40dc-9f9a-e1e6da6c6dee" />
+</p>
 
 ## ✨ Giao diện
 
