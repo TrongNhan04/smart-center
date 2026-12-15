@@ -66,7 +66,7 @@ smart-center/
     src="https://github.com/user-attachments/assets/c44c7379-57c7-4a4b-b5f5-8e35b1871d82" />
 </p>
 
-### 3. Phụ huynh (Parent Mobile App)
+### 3. Phụ huynh (Parent App)
 <p align="center"> 
   <img width="270" alt="Kết quả buổi học" src="https://github.com/user-attachments/assets/befa9048-7372-491d-bca7-0fee8f99ccae" />
   <img width="270" alt="Danh sách hóa đơn" src="https://github.com/user-attachments/assets/6f5d7a5c-5cd5-475d-9e8d-4866100fc2b1" />
